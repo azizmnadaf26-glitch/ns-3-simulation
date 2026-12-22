@@ -1,0 +1,718 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+[V3 telemetry] Root queue discipline: ns3::FqCoDelQueueDisc
+[V3] Quantitative feedback: ENABLED
+
+ENFS v3-B - Predictive Feedback Controller
+Senders: 5
+Startup offset: 50 ms per sender index
+TCP: NewReno; data port: 5000
+ENFS feedback: UDP port 9000
+Bottleneck: 8 Mbps; queue limit: 20 packets
+Congestion threshold: 15 packets; clear threshold: 10 packets
+Persistence interval: 50 ms
+Simulation duration: 12 seconds
+
+[Sender 1] TCP connected at 1.02213 s
+[Sender 2] TCP connected at 1.07378 s
+[Sender 3] TCP connected at 1.12268 s
+[ENFS v2] Congestion candidate started at 1.13453 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 1.14142 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 1.15044 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 1.15085 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 1.15308 s; queue = 15 packets
+[Sender 4] TCP connected at 1.18048 s
+
+[ENFS v2] Congestion confirmed at 1.20308 s; persistence = 50 ms; queue = 20 packets; event #1
+[Sender 5] TCP connected at 1.23323 s
+[ENFS v2] Clear candidate started at 1.6875 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 1.68809 s; queue = 10 packets
+
+[ENFS v2] Congestion clear confirmed at 1.73809 s; persistence = 50 ms; queue = 1 packets
+[ENFS v2] Congestion candidate started at 2.77545 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.78194 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.78764 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.79325 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.79979 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.79983 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.80654 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.81195 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.8127 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.81274 s; queue = 15 packets
+
+[ENFS v2] Congestion confirmed at 2.86274 s; persistence = 50 ms; queue = 20 packets; event #2
+[ENFS v2] Clear candidate started at 3.11536 s; queue = 10 packets
+
+[ENFS v2] Congestion clear confirmed at 3.16536 s; persistence = 50 ms; queue = 1 packets
+[ENFS v2] Congestion candidate started at 3.3942 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.39538 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.41065 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.41765 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.41886 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.42605 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.43324 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.43442 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.43447 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.44102 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.44105 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.44895 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.44898 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.45625 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.4642 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.46667 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.47048 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.47171 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.4719 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.47386 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.47729 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.47732 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.47824 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.48004 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.48009 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.48559 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.48766 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.49281 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.49514 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.4997 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.50814 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.51566 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.52312 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.53128 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.53133 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 3.53977 s; queue = 15 packets
+
+[ENFS v2] Congestion confirmed at 3.58977 s; persistence = 50 ms; queue = 20 packets; event #3
+[ENFS v2] Clear candidate started at 4.289 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 4.30134 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 4.30987 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 4.31148 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 4.32162 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 4.32441 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 4.32543 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 4.32645 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 4.32763 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 4.33042 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 4.33514 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 4.33852 s; queue = 10 packets
+
+[ENFS v2] Congestion clear confirmed at 4.38852 s; persistence = 50 ms; queue = 0 packets
+[ENFS v2] Congestion candidate started at 4.98249 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 4.98891 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 4.99642 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.0039 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.00603 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.01177 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.01417 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.01934 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.02007 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.0234 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.02735 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.03148 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.03523 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.03937 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.0414 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.04232 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.04739 s; queue = 15 packets
+
+[ENFS v2] Congestion confirmed at 5.09739 s; persistence = 50 ms; queue = 20 packets; event #4
+[ENFS v2] Clear candidate started at 5.3922 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 5.39703 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 5.39864 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 5.40025 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 5.40508 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 5.41313 s; queue = 10 packets
+
+[ENFS v2] Congestion clear confirmed at 5.46313 s; persistence = 50 ms; queue = 2 packets
+[ENFS v2] Congestion candidate started at 5.86488 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.87891 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.887 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.88703 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.89415 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.8986 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.90121 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.90496 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.90565 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.90841 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.91201 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.91334 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.91539 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 5.91543 s; queue = 15 packets
+
+[ENFS v2] Congestion confirmed at 5.96543 s; persistence = 50 ms; queue = 20 packets; event #5
+[ENFS v2] Clear candidate started at 6.21164 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.21325 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.21486 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.21969 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.2213 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.22291 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.22774 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.22935 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.23579 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.23681 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.2374 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.24384 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.25189 s; queue = 10 packets
+
+[ENFS v2] Congestion clear confirmed at 6.30189 s; persistence = 50 ms; queue = 2 packets
+[ENFS v2] Congestion candidate started at 6.6461 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.65401 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.66061 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.6613 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.66888 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.67614 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.68417 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.68496 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.69101 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.69195 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.692 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.69753 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.69857 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.69966 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.70536 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.70665 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.71145 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.7137 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.71919 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.72074 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 6.7448 s; queue = 15 packets
+
+[ENFS v2] Congestion confirmed at 6.7948 s; persistence = 50 ms; queue = 20 packets; event #6
+[ENFS v2] Clear candidate started at 6.9721 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.98015 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.9882 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.99464 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.99625 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 6.99947 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.00269 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.0043 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.01074 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.01718 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.01879 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.02523 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.02684 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.03328 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.03489 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.04294 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.05099 s; queue = 10 packets
+
+[ENFS v2] Congestion clear confirmed at 7.10099 s; persistence = 50 ms; queue = 2 packets
+[ENFS v2] Congestion candidate started at 7.48168 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.48926 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.49433 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.49599 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.49671 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.50424 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.50463 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.51221 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.51291 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.51295 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.51805 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.52073 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.52545 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.52912 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.53393 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.53615 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.53754 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.54266 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.54363 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.54487 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.54922 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.55078 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.55665 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.55809 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.56338 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.56524 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.57085 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.5709 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.57321 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.5737 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.57938 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.58131 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.58192 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.58536 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.58541 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.58752 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.58923 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.59397 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.59576 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.59766 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.59825 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.59829 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.60329 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.60628 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.60766 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.61029 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.61205 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.61446 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.61936 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.6232 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.62813 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.63095 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.63874 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.64022 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.64591 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.64722 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.65365 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.65542 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.66201 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.66316 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.66392 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.66974 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.67208 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.67758 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.68046 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.686 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.68869 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.6921 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.69573 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.6971 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.70031 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.70344 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.7045 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.70455 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.70805 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.7117 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.71219 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.71605 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.71999 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.72076 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.72393 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.72859 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.73257 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.73576 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.73703 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.74063 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.74355 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.74508 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.74816 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.75206 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.7536 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.7569 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.7598 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.76291 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.76803 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.7695 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.76953 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.7768 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.78493 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.78756 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.79305 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.79309 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.80131 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.80811 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.80814 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.80947 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.81691 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.81964 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.82436 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.8256 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.83288 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.83592 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.84053 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.84143 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.84863 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.84938 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.84943 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.85704 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.86564 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.86569 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.87407 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.88199 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.8906 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.90348 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 7.91127 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.53929 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.54106 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.54653 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.54807 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.55418 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.55468 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.55665 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.56216 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.56239 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.56452 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.56944 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.57219 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.57657 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.57683 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.58387 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.58817 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.5914 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.59637 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.59874 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.59934 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.60489 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.60679 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.61386 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.62069 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 8.62833 s; queue = 15 packets
+
+[ENFS v2] Congestion confirmed at 8.67833 s; persistence = 50 ms; queue = 17 packets; event #7
+[ENFS v2] Clear candidate started at 8.75924 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.785 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.79305 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.79788 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.8011 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.80593 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.80915 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.81398 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.8172 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.81881 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.82203 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.82525 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.82584 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.82686 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.83008 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.8333 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.83491 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.83813 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.83974 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.84135 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.84296 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.84355 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.84618 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.84779 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.85101 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.85423 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.85745 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.85906 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.86228 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.8655 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.87033 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.87355 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.87838 s; queue = 10 packets
+
+[ENFS v2] Congestion clear confirmed at 8.92838 s; persistence = 50 ms; queue = 4 packets
+[ENFS v2] Congestion candidate started at 9.31276 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.32908 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.33719 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.35328 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.3613 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.38548 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.39355 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.40128 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.40794 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.409 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.41429 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.41756 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.42144 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.42332 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.4254 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.42865 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.43157 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.43361 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.43695 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.43983 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.43986 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.44488 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.44708 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.44991 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.45201 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.45545 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.45908 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.4603 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.46035 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.46367 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.46558 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.46562 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.46627 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.47392 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.47429 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.47595 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.48136 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.48968 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.49779 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.49783 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.50544 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.51399 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.51766 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.52209 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.52639 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.52959 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.5345 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.53754 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.54316 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.5451 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.55166 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.55318 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.55976 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.56181 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.56722 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.56771 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.56937 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.57111 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.5759 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.5772 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.57941 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.58469 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.58558 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.58696 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.59212 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.60004 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.60861 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.61555 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.61654 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.61751 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.62377 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.62386 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.63178 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.63956 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.64775 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.64825 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.65583 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.65765 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.66374 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.66422 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.66587 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.67264 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.67442 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.6807 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.68266 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.6851 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.68918 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.69072 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.69175 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.69318 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.69875 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.70152 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.70554 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.70665 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.70915 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.71441 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.71617 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.71622 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.71741 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.72331 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.7248 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.72484 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.73321 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.73367 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.74214 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.75012 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 9.75893 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2489 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2523 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2541 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2551 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2559 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2605 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2621 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2701 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2778 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2847 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2855 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2923 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.2946 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.3009 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.301 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.3081 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.3106 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.3148 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.3154 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.317 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.3187 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.3222 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.3257 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.3302 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.3333 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.3704 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.3862 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.4024 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.4109 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.4189 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 10.4362 s; queue = 15 packets
+
+[ENFS v2] Congestion confirmed at 10.4862 s; persistence = 50 ms; queue = 20 packets; event #8
+[ENFS v2] Clear candidate started at 10.5591 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.5671 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.5687 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.5752 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.5832 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.5913 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.5993 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.6025 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.6042 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.6074 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.6122 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.6138 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.6154 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.6203 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.6219 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.6235 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.6283 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.6299 s; queue = 10 packets
+
+[ENFS v2] Congestion clear confirmed at 10.6799 s; persistence = 50 ms; queue = 4 packets
+[ENFS v2] Congestion candidate started at 11.0406 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.0475 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.0479 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.0558 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.0562 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.0635 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.0646 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.07 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.0708 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.0777 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.0854 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.0865 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.0932 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.0961 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1017 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1088 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1164 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1234 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1245 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1283 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1314 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.132 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1391 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1465 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1622 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1709 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1783 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1863 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1898 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1912 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1946 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.198 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.1992 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2064 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2072 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2147 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2188 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2206 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2207 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2225 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2235 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.225 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2289 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2298 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2322 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2366 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2395 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2415 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2454 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2498 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2531 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2577 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2605 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2626 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2639 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2653 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.269 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.269 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2709 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.272 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2772 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2804 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2816 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2853 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2885 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2913 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2937 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2937 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.2969 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3047 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3056 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3126 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3207 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3286 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3303 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3366 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3366 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3399 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3451 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3481 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3535 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.3567 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.8732 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.8815 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.8897 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.8946 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.8962 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9044 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9137 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9214 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9294 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9366 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9369 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9425 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9456 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.951 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9532 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9585 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.96 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9618 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9662 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9662 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9677 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9692 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9733 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9739 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9756 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9779 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9806 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9807 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9822 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9843 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9855 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9879 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9891 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9906 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9917 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9935 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9936 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.997 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 11.9982 s; queue = 15 packets
+
+===== ENFS V3 CONTROLLER DIAGNOSTICS =====
+Quantitative control epochs: 219
+Final recommended rate: 1.46363 Mbps
+Invalid feedback messages: 0
+[V3 telemetry] Measurement CSV saved.
+Flow 1: 10.1.1.1 -> 10.2.0.2
+  TX packets: 3997, RX packets: 3989, lost: 8
+  Throughput: 1.554 Mbps
+  Mean packet delay: 20.142 ms
+
+Flow 3: 10.1.2.1 -> 10.2.0.2
+  TX packets: 3948, RX packets: 3940, lost: 8
+  Throughput: 1.544 Mbps
+  Mean packet delay: 20.164 ms
+
+Flow 10: 10.1.3.1 -> 10.2.0.2
+  TX packets: 3761, RX packets: 3754, lost: 7
+  Throughput: 1.501 Mbps
+  Mean packet delay: 20.361 ms
+
+Flow 12: 10.1.4.1 -> 10.2.0.2
+  TX packets: 3865, RX packets: 3859, lost: 6
+  Throughput: 1.528 Mbps
+  Mean packet delay: 19.590 ms
+
+Flow 14: 10.1.5.1 -> 10.2.0.2
+  TX packets: 3806, RX packets: 3800, lost: 6
+  Throughput: 1.521 Mbps
+  Mean packet delay: 19.484 ms
+
+\n===== PER-SENDER FEEDBACK DIAGNOSTICS =====\nSender 1: received=219, fresh=219, stale=0, state_changes=144\nSender 2: received=219, fresh=219, stale=0, state_changes=144\nSender 3: received=219, fresh=219, stale=0, state_changes=144\nSender 4: received=219, fresh=219, stale=0, state_changes=144\nSender 5: received=219, fresh=219, stale=0, state_changes=144\n===== ENFS AGGREGATE RESULTS =====\nTransmitted packets: 19377
+Received packets: 19342
+Lost packets (FlowMonitor): 35
+Loss ratio: 0.002
+Aggregate throughput estimate: 7.575 Mbps
+Mean packet delay: 19.949 ms
+Maximum queue occupancy: 20 packets
+Queue occupancy change events: 38684
+Congestion episodes: 8
+Feedback messages sent: 1095
+Feedback messages received: 1095
+
+===== ENFS V2 TEMPORAL HYSTERESIS DIAGNOSTICS =====
+Congestion candidates started: 512
+Congestion candidates cancelled: 504
+Congestion transitions confirmed: 8
+Clear candidates started: 102
+Clear candidates cancelled: 94
+Clear transitions confirmed: 8

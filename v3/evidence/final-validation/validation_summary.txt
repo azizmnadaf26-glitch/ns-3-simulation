@@ -1,0 +1,189 @@
+PASS 1/60: standard, seed 106, v2 | Goodput: 7.211078 Mbps
+PASS 2/60: standard, seed 106, v3-periodic | Goodput: 6.969082 Mbps
+PASS 3/60: standard, seed 106, v3-adaptive | Goodput: 6.969082 Mbps
+PASS 4/60: standard, seed 107, v2 | Goodput: 7.210310 Mbps
+PASS 5/60: standard, seed 107, v3-periodic | Goodput: 6.848640 Mbps
+PASS 6/60: standard, seed 107, v3-adaptive | Goodput: 6.848640 Mbps
+PASS 7/60: standard, seed 108, v2 | Goodput: 7.209920 Mbps
+PASS 8/60: standard, seed 108, v3-periodic | Goodput: 6.886941 Mbps
+PASS 9/60: standard, seed 108, v3-adaptive | Goodput: 6.886941 Mbps
+PASS 10/60: standard, seed 109, v2 | Goodput: 7.209920 Mbps
+PASS 11/60: standard, seed 109, v3-periodic | Goodput: 6.856675 Mbps
+PASS 12/60: standard, seed 109, v3-adaptive | Goodput: 6.856675 Mbps
+PASS 13/60: standard, seed 110, v2 | Goodput: 7.201391 Mbps
+PASS 14/60: standard, seed 110, v3-periodic | Goodput: 6.953559 Mbps
+PASS 15/60: standard, seed 110, v3-adaptive | Goodput: 6.953559 Mbps
+PASS 16/60: low-load, seed 106, v2 | Goodput: 5.974185 Mbps
+PASS 17/60: low-load, seed 106, v3-periodic | Goodput: 5.974185 Mbps
+PASS 18/60: low-load, seed 106, v3-adaptive | Goodput: 5.974185 Mbps
+PASS 19/60: low-load, seed 107, v2 | Goodput: 5.964707 Mbps
+PASS 20/60: low-load, seed 107, v3-periodic | Goodput: 5.964707 Mbps
+PASS 21/60: low-load, seed 107, v3-adaptive | Goodput: 5.964707 Mbps
+PASS 22/60: low-load, seed 108, v2 | Goodput: 5.961548 Mbps
+PASS 23/60: low-load, seed 108, v3-periodic | Goodput: 5.961548 Mbps
+PASS 24/60: low-load, seed 108, v3-adaptive | Goodput: 5.961548 Mbps
+PASS 25/60: low-load, seed 109, v2 | Goodput: 5.966540 Mbps
+PASS 26/60: low-load, seed 109, v3-periodic | Goodput: 5.966540 Mbps
+PASS 27/60: low-load, seed 109, v3-adaptive | Goodput: 5.966540 Mbps
+PASS 28/60: low-load, seed 110, v2 | Goodput: 5.971805 Mbps
+PASS 29/60: low-load, seed 110, v3-periodic | Goodput: 5.971805 Mbps
+PASS 30/60: low-load, seed 110, v3-adaptive | Goodput: 5.971805 Mbps
+PASS 31/60: heavy-load, seed 106, v2 | Goodput: 7.202118 Mbps
+PASS 32/60: heavy-load, seed 106, v3-periodic | Goodput: 6.918534 Mbps
+PASS 33/60: heavy-load, seed 106, v3-adaptive | Goodput: 6.918534 Mbps
+PASS 34/60: heavy-load, seed 107, v2 | Goodput: 7.210234 Mbps
+PASS 35/60: heavy-load, seed 107, v3-periodic | Goodput: 6.918144 Mbps
+PASS 36/60: heavy-load, seed 107, v3-adaptive | Goodput: 6.918144 Mbps
+PASS 37/60: heavy-load, seed 108, v2 | Goodput: 7.208756 Mbps
+PASS 38/60: heavy-load, seed 108, v3-periodic | Goodput: 6.858118 Mbps
+PASS 39/60: heavy-load, seed 108, v3-adaptive | Goodput: 6.858118 Mbps
+PASS 40/60: heavy-load, seed 109, v2 | Goodput: 7.208367 Mbps
+PASS 41/60: heavy-load, seed 109, v3-periodic | Goodput: 6.931171 Mbps
+PASS 42/60: heavy-load, seed 109, v3-adaptive | Goodput: 6.931171 Mbps
+PASS 43/60: heavy-load, seed 110, v2 | Goodput: 7.210013 Mbps
+PASS 44/60: heavy-load, seed 110, v3-periodic | Goodput: 6.914985 Mbps
+PASS 45/60: heavy-load, seed 110, v3-adaptive | Goodput: 6.914985 Mbps
+PASS 46/60: reduced-capacity, seed 106, v2 | Goodput: 4.505391 Mbps
+PASS 47/60: reduced-capacity, seed 106, v3-periodic | Goodput: 4.321885 Mbps
+PASS 48/60: reduced-capacity, seed 106, v3-adaptive | Goodput: 4.321885 Mbps
+PASS 49/60: reduced-capacity, seed 107, v2 | Goodput: 4.514339 Mbps
+PASS 50/60: reduced-capacity, seed 107, v3-periodic | Goodput: 4.328593 Mbps
+PASS 51/60: reduced-capacity, seed 107, v3-adaptive | Goodput: 4.328593 Mbps
+PASS 52/60: reduced-capacity, seed 108, v2 | Goodput: 4.511476 Mbps
+PASS 53/60: reduced-capacity, seed 108, v3-periodic | Goodput: 4.274496 Mbps
+PASS 54/60: reduced-capacity, seed 108, v3-adaptive | Goodput: 4.274496 Mbps
+PASS 55/60: reduced-capacity, seed 109, v2 | Goodput: 4.514729 Mbps
+PASS 56/60: reduced-capacity, seed 109, v3-periodic | Goodput: 4.311081 Mbps
+PASS 57/60: reduced-capacity, seed 109, v3-adaptive | Goodput: 4.311081 Mbps
+PASS 58/60: reduced-capacity, seed 110, v2 | Goodput: 4.514153 Mbps
+PASS 59/60: reduced-capacity, seed 110, v3-periodic | Goodput: 4.350708 Mbps
+PASS 60/60: reduced-capacity, seed 110, v3-adaptive | Goodput: 4.350708 Mbps
+
+===== FINAL APPLICATION GOODPUT COMPARISON =====
+
+=================================================================
+STANDARD
+=================================================================
+
+v2
+application_payload_bytes     : 9911720.000000  SD=5521.225951
+application_goodput_mbps      :     7.208524  SD=0.004015
+ip_throughput_mbps            :     7.922400  SD=0.001949
+mean_delay_ms                 :    29.882200  SD=0.634036
+flowmonitor_lost              :    75.000000  SD=2.121320
+feedback_sent                 :    21.000000  SD=5.477226
+
+v3-periodic
+application_payload_bytes     : 9491596.800000  SD=76191.642502
+application_goodput_mbps      :     6.902979  SD=0.055412
+ip_throughput_mbps            :     7.634800  SD=0.065044
+mean_delay_ms                 :    19.868600  SD=0.346950
+flowmonitor_lost              :    33.600000  SD=5.639149
+feedback_sent                 :  1095.000000  SD=0.000000
+
+v3-adaptive
+application_payload_bytes     : 9491596.800000  SD=76191.642502
+application_goodput_mbps      :     6.902979  SD=0.055412
+ip_throughput_mbps            :     7.634800  SD=0.065044
+mean_delay_ms                 :    19.868600  SD=0.346950
+flowmonitor_lost              :    33.600000  SD=5.639149
+feedback_sent                 :   771.000000  SD=37.815341
+
+=================================================================
+LOW-LOAD
+=================================================================
+
+v2
+application_payload_bytes     : 8205665.600000  SD=7113.015451
+application_goodput_mbps      :     5.967757  SD=0.005173
+ip_throughput_mbps            :     6.604400  SD=0.005459
+mean_delay_ms                 :    12.518200  SD=0.019842
+flowmonitor_lost              :     0.000000  SD=0.000000
+feedback_sent                 :     0.000000  SD=0.000000
+
+v3-periodic
+application_payload_bytes     : 8205665.600000  SD=7113.015451
+application_goodput_mbps      :     5.967757  SD=0.005173
+ip_throughput_mbps            :     6.604400  SD=0.005459
+mean_delay_ms                 :    12.518200  SD=0.019842
+flowmonitor_lost              :     0.000000  SD=0.000000
+feedback_sent                 :   438.000000  SD=0.000000
+
+v3-adaptive
+application_payload_bytes     : 8205665.600000  SD=7113.015451
+application_goodput_mbps      :     5.967757  SD=0.005173
+ip_throughput_mbps            :     6.604400  SD=0.005459
+mean_delay_ms                 :    12.518200  SD=0.019842
+flowmonitor_lost              :     0.000000  SD=0.000000
+feedback_sent                 :   110.000000  SD=0.000000
+
+=================================================================
+HEAVY-LOAD
+=================================================================
+
+v2
+application_payload_bytes     : 9910859.200000  SD=4575.785310
+application_goodput_mbps      :     7.207898  SD=0.003328
+ip_throughput_mbps            :     7.923600  SD=0.000548
+mean_delay_ms                 :    36.366800  SD=0.396181
+flowmonitor_lost              :   150.200000  SD=1.788854
+feedback_sent                 :    14.400000  SD=8.763561
+
+v3-periodic
+application_payload_bytes     : 9498761.600000  SD=39419.541306
+application_goodput_mbps      :     6.908190  SD=0.028669
+ip_throughput_mbps            :     7.640000  SD=0.032016
+mean_delay_ms                 :    21.770600  SD=0.249501
+flowmonitor_lost              :    71.000000  SD=4.636809
+feedback_sent                 :  1752.000000  SD=0.000000
+
+v3-adaptive
+application_payload_bytes     : 9498761.600000  SD=39419.541306
+application_goodput_mbps      :     6.908190  SD=0.028669
+ip_throughput_mbps            :     7.640000  SD=0.032016
+mean_delay_ms                 :    21.770600  SD=0.249501
+flowmonitor_lost              :    71.000000  SD=4.636809
+feedback_sent                 :  1160.000000  SD=80.597767
+
+=================================================================
+REDUCED-CAPACITY
+=================================================================
+
+v2
+application_payload_bytes     : 6204024.000000  SD=5391.869435
+application_goodput_mbps      :     4.512018  SD=0.003921
+ip_throughput_mbps            :     4.961000  SD=0.000000
+mean_delay_ms                 :    41.151000  SD=0.343460
+flowmonitor_lost              :    87.600000  SD=2.792848
+feedback_sent                 :    23.000000  SD=19.235384
+
+v3-periodic
+application_payload_bytes     : 5936360.000000  SD=38497.125919
+application_goodput_mbps      :     4.317353  SD=0.027998
+ip_throughput_mbps            :     4.773800  SD=0.031972
+mean_delay_ms                 :    23.102800  SD=0.342539
+flowmonitor_lost              :    38.200000  SD=2.049390
+feedback_sent                 :  1095.000000  SD=0.000000
+
+v3-adaptive
+application_payload_bytes     : 5936360.000000  SD=38497.125919
+application_goodput_mbps      :     4.317353  SD=0.027998
+ip_throughput_mbps            :     4.773800  SD=0.031972
+mean_delay_ms                 :    23.102800  SD=0.342539
+flowmonitor_lost              :    38.200000  SD=2.049390
+feedback_sent                 :   680.000000  SD=38.078866
+
+===== PAIRED GOODPUT COMPARISON =====
+standard           vs v2           delta=-0.305544 Mbps CI=[-0.376598, -0.234491]
+standard           vs v3-periodic  delta=+0.000000 Mbps CI=[0.000000, 0.000000]
+low-load           vs v2           delta=+0.000000 Mbps CI=[0.000000, 0.000000]
+low-load           vs v3-periodic  delta=+0.000000 Mbps CI=[0.000000, 0.000000]
+heavy-load         vs v2           delta=-0.299707 Mbps CI=[-0.336123, -0.263291]
+heavy-load         vs v3-periodic  delta=+0.000000 Mbps CI=[0.000000, 0.000000]
+reduced-capacity   vs v2           delta=-0.194665 Mbps CI=[-0.228952, -0.160378]
+reduced-capacity   vs v3-periodic  delta=+0.000000 Mbps CI=[0.000000, 0.000000]
+
+===== FINAL VALIDATION PASSED =====
+60/60 simulations completed.
+60/60 telemetry files identical to robustness references.
+Application goodput results saved.

@@ -1,0 +1,126 @@
+
+=================================================================
+PREDICTION HORIZON: 0 ms
+=================================================================
+throughput_mbps                 :     7.564600  SD=0.092330
+mean_delay_ms                   :    20.101800  SD=0.540869
+flowmonitor_lost                :    33.200000  SD=2.489980
+utilization_pct                 :    95.081575  SD=1.157640
+startup_utilization_pct         :    81.938340  SD=3.741252
+later_utilization_pct           :    98.002293  SD=0.738851
+mean_queue_bytes                :  8214.272364  SD=412.121033
+p95_queue_bytes                 : 23202.400000  SD=2089.311083
+peak_queue_bytes                : 103737.600000  SD=1842.951112
+full_device_pct                 :    21.854545  SD=4.300970
+startup_drops                   :    27.600000  SD=0.547723
+later_drops                     :     5.600000  SD=2.073644
+total_disc_drops                :    33.200000  SD=2.489980
+received_ip_bytes               : 10430085.600000  SD=131143.099875
+jain_fairness                   :     0.999699  SD=0.000124
+minimum_rate_mbps               :     0.631649  SD=0.032089
+final_rate_mbps                 :     1.455304  SD=0.052472
+mean_abs_prediction_bytes       :     0.000000  SD=0.000000
+feedback_sent                   :  1095.000000  SD=0.000000
+
+=================================================================
+PREDICTION HORIZON: 25 ms
+=================================================================
+throughput_mbps                 :     7.636400  SD=0.061378
+mean_delay_ms                   :    19.758800  SD=0.210070
+flowmonitor_lost                :    30.200000  SD=3.492850
+utilization_pct                 :    95.986073  SD=0.770397
+startup_utilization_pct         :    85.427180  SD=3.313430
+later_utilization_pct           :    98.332493  SD=0.319718
+mean_queue_bytes                :  7975.506182  SD=193.355231
+p95_queue_bytes                 : 20604.000000  SD=1177.118516
+peak_queue_bytes                : 101352.800000  SD=3413.887403
+full_device_pct                 :    21.018182  SD=1.674308
+startup_drops                   :    28.600000  SD=1.341641
+later_drops                     :     1.600000  SD=3.577709
+total_disc_drops                :    30.200000  SD=3.492850
+received_ip_bytes               : 10525810.400000  SD=84453.491324
+jain_fairness                   :     0.999751  SD=0.000016
+minimum_rate_mbps               :     0.683739  SD=0.023024
+final_rate_mbps                 :     1.441653  SD=0.044091
+mean_abs_prediction_bytes       :   746.577272  SD=30.554427
+feedback_sent                   :  1095.000000  SD=0.000000
+
+=================================================================
+PREDICTION HORIZON: 50 ms
+=================================================================
+throughput_mbps                 :     7.708000  SD=0.075541
+mean_delay_ms                   :    19.333000  SD=0.363474
+flowmonitor_lost                :    28.600000  SD=3.847077
+utilization_pct                 :    96.886055  SD=0.951560
+startup_utilization_pct         :    87.758520  SD=2.558761
+later_utilization_pct           :    98.914396  SD=0.629642
+mean_queue_bytes                :  7630.899273  SD=285.976928
+p95_queue_bytes                 : 18539.200000  SD=2286.362001
+peak_queue_bytes                : 100583.200000  SD=2482.589616
+full_device_pct                 :    14.327273  SD=3.723723
+startup_drops                   :    27.400000  SD=1.673320
+later_drops                     :     1.200000  SD=2.683282
+total_disc_drops                :    28.600000  SD=3.847077
+received_ip_bytes               : 10624886.400000  SD=101973.186578
+jain_fairness                   :     0.999751  SD=0.000029
+minimum_rate_mbps               :     0.732874  SD=0.022418
+final_rate_mbps                 :     1.438450  SD=0.048800
+mean_abs_prediction_bytes       :  1253.592784  SD=69.493103
+feedback_sent                   :  1095.000000  SD=0.000000
+
+=================================================================
+PREDICTION HORIZON: 100 ms
+=================================================================
+throughput_mbps                 :     7.711000  SD=0.087889
+mean_delay_ms                   :    19.238600  SD=0.465547
+flowmonitor_lost                :    28.800000  SD=4.816638
+utilization_pct                 :    96.925116  SD=1.105834
+startup_utilization_pct         :    86.782440  SD=3.413513
+later_utilization_pct           :    99.179044  SD=0.605974
+mean_queue_bytes                :  7524.053818  SD=373.179683
+p95_queue_bytes                 : 17406.400000  SD=3725.769290
+peak_queue_bytes                : 98080.800000  SD=3341.190686
+full_device_pct                 :    12.072727  SD=4.690151
+startup_drops                   :    26.600000  SD=1.516575
+later_drops                     :     2.200000  SD=3.492850
+total_disc_drops                :    28.800000  SD=4.816638
+received_ip_bytes               : 10628166.400000  SD=119870.525872
+jain_fairness                   :     0.999697  SD=0.000130
+minimum_rate_mbps               :     0.745703  SD=0.028328
+final_rate_mbps                 :     1.417684  SD=0.034910
+mean_abs_prediction_bytes       :  2023.030320  SD=223.690133
+feedback_sent                   :  1095.000000  SD=0.000000
+
+===== PAIRED COMPARISON AGAINST V3-A =====
+
+Prediction: 25 ms
+throughput_mbps             : +0.0718
+mean_delay_ms               : -0.3430
+flowmonitor_lost            : -3.0000
+utilization_pct             : +0.9045
+mean_queue_bytes            : -238.7662
+peak_queue_bytes            : -2384.8000
+startup_drops               : +1.0000
+later_drops                 : -4.0000
+
+Prediction: 50 ms
+throughput_mbps             : +0.1434
+mean_delay_ms               : -0.7688
+flowmonitor_lost            : -4.6000
+utilization_pct             : +1.8045
+mean_queue_bytes            : -583.3731
+peak_queue_bytes            : -3154.4000
+startup_drops               : -0.2000
+later_drops                 : -4.4000
+
+Prediction: 100 ms
+throughput_mbps             : +0.1464
+mean_delay_ms               : -0.8632
+flowmonitor_lost            : -4.4000
+utilization_pct             : +1.8435
+mean_queue_bytes            : -690.2185
+peak_queue_bytes            : -5656.8000
+startup_drops               : -1.0000
+later_drops                 : -3.4000
+
+===== PREDICTION ANALYSIS COMPLETED =====

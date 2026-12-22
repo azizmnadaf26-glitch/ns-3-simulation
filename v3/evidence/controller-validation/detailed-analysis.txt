@@ -1,0 +1,97 @@
+
+============================================================
+MODE: COMPATIBILITY
+============================================================
+
+===== ACTIVE PERIOD: 1-12 seconds =====
+Samples: 1100
+Mean device queue: 18.961 packets
+Mean FqCoDel queue: 12.131 packets
+Peak FqCoDel queue: 143
+Mean combined queue: 18261.013 bytes
+95th-percentile combined queue: 23560.000 bytes
+Peak combined queue: 94124 bytes
+Device full-queue samples: 86.82%
+Mean incoming traffic: 7.969 Mbps
+Mean transmission rate: 7.949 Mbps
+Bottleneck utilization: 99.37%
+Device drops: 0
+FqCoDel drops: 75
+
+===== LATER PERIOD: 3-12 seconds =====
+Samples: 900
+Mean device queue: 19.818 packets
+Mean FqCoDel queue: 10.471 packets
+Peak FqCoDel queue: 23
+Mean combined queue: 17849.502 bytes
+95th-percentile combined queue: 22972.000 bytes
+Peak combined queue: 25324 bytes
+Device full-queue samples: 94.67%
+Mean incoming traffic: 8.000 Mbps
+Mean transmission rate: 8.000 Mbps
+Bottleneck utilization: 100.00%
+Device drops: 0
+FqCoDel drops: 46
+
+===== FLOWMONITOR BYTE ANALYSIS =====
+TCP data flows: 5
+Total transmitted IP bytes: 11156044
+Total received IP bytes: 11082544
+Normalized delivered IP rate (11-second denominator): 8.060 Mbps
+Jain delivered-byte fairness: 0.998475
+
+============================================================
+MODE: QUANTITATIVE
+============================================================
+
+===== ACTIVE PERIOD: 1-12 seconds =====
+Samples: 1100
+Mean device queue: 10.286 packets
+Mean FqCoDel queue: 6.539 packets
+Peak FqCoDel queue: 183
+Mean combined queue: 9198.809 bytes
+95th-percentile combined queue: 27468.000 bytes
+Peak combined queue: 115884 bytes
+Device full-queue samples: 28.64%
+Mean incoming traffic: 7.503 Mbps
+Mean transmission rate: 7.507 Mbps
+Bottleneck utilization: 93.84%
+Device drops: 0
+FqCoDel drops: 37
+
+===== LATER PERIOD: 3-12 seconds =====
+Samples: 900
+Mean device queue: 10.941 packets
+Mean FqCoDel queue: 2.264 packets
+Peak FqCoDel queue: 39
+Mean combined queue: 7043.122 bytes
+95th-percentile combined queue: 16776.000 bytes
+Peak combined queue: 31692 bytes
+Device full-queue samples: 28.56%
+Mean incoming traffic: 7.779 Mbps
+Mean transmission rate: 7.796 Mbps
+Bottleneck utilization: 97.45%
+Device drops: 0
+FqCoDel drops: 6
+
+===== FLOWMONITOR BYTE ANALYSIS =====
+TCP data flows: 5
+Total transmitted IP bytes: 10322540
+Total received IP bytes: 10302224
+Normalized delivered IP rate (11-second denominator): 7.493 Mbps
+Jain delivered-byte fairness: 0.999766
+
+===== DELIVERED BYTE COMPARISON =====
+V2: 11082544
+V3-A: 10302224
+Change: -7.041%
+
+===== QUANTITATIVE CONTROLLER ANALYSIS =====
+Total control epochs: 219
+Minimum recommended rate: 0.594334 Mbps
+Maximum recommended rate: 3.000000 Mbps
+Final recommended rate: 1.472475 Mbps
+Later-period mean rate: 1.395637 Mbps
+Later-period rate SD: 0.122682
+
+===== ANALYSIS COMPLETED =====

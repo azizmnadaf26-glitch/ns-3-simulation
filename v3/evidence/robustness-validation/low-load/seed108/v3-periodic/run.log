@@ -1,0 +1,50 @@
+[V3 telemetry] Root queue discipline: ns3::FqCoDelQueueDisc
+[V3] Quantitative feedback: ENABLED
+
+ENFS v3-C - Adaptive Feedback Controller
+Senders: 2
+Startup offset: 50 ms per sender index
+TCP: NewReno; data port: 5000
+ENFS feedback: UDP port 9000
+Bottleneck: 8 Mbps; queue limit: 20 packets
+Congestion threshold: 15 packets; clear threshold: 10 packets
+Persistence interval: 50 ms
+Simulation duration: 12 seconds
+
+[Sender 1] TCP connected at 1.02213 s
+[Sender 2] TCP connected at 1.07364 s
+
+===== ENFS V3 CONTROLLER DIAGNOSTICS =====
+Quantitative control epochs: 219
+Final recommended rate: 3 Mbps
+Invalid feedback messages: 0
+[V3 telemetry] Measurement CSV saved.
+Flow 1: 10.1.1.1 -> 10.2.0.2
+  TX packets: 8521, RX packets: 8521, lost: 0
+  Throughput: 3.306 Mbps
+  Mean packet delay: 12.562 ms
+
+Flow 3: 10.1.2.1 -> 10.2.0.2
+  TX packets: 8482, RX packets: 8482, lost: 0
+  Throughput: 3.307 Mbps
+  Mean packet delay: 12.498 ms
+
+\n===== PER-SENDER FEEDBACK DIAGNOSTICS =====\nSender 1: received=219, fresh=219, stale=0, state_changes=0\nSender 2: received=219, fresh=219, stale=0, state_changes=0\n===== ENFS AGGREGATE RESULTS =====\nTransmitted packets: 17003
+Received packets: 17003
+Lost packets (FlowMonitor): 0
+Loss ratio: 0.000
+Aggregate throughput estimate: 6.598 Mbps
+Mean packet delay: 12.530 ms
+Maximum queue occupancy: 12 packets
+Queue occupancy change events: 34006
+Congestion episodes: 0
+Feedback messages sent: 438
+Feedback messages received: 438
+
+===== ENFS V2 TEMPORAL HYSTERESIS DIAGNOSTICS =====
+Congestion candidates started: 0
+Congestion candidates cancelled: 0
+Congestion transitions confirmed: 0
+Clear candidates started: 0
+Clear candidates cancelled: 0
+Clear transitions confirmed: 0

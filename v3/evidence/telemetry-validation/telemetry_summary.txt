@@ -1,0 +1,55 @@
+===== TELEMETRY VALIDATION =====
+Total samples: 1200
+Active-period samples: 1100
+
+===== DEVICE QUEUE =====
+
+device_queue_packets
+  Mean: 18.961 packets
+  Peak: 20.000 packets
+
+device_queue_bytes
+  Mean: 11169.784 bytes
+  Peak: 11800.000 bytes
+
+===== FQ-CODEL QUEUE =====
+
+disc_queue_packets
+  Mean: 12.131 packets
+  Peak: 143.000 packets
+
+disc_queue_bytes
+  Mean: 7091.229 bytes
+  Peak: 82644.000 bytes
+
+===== TRAFFIC RATES =====
+
+device_arrival_mbps
+  Mean: 7.958 Mbps
+  Peak: 12.198 Mbps
+
+disc_arrival_mbps
+  Mean: 7.969 Mbps
+  Peak: 14.541 Mbps
+
+transmission_mbps
+  Mean: 7.949 Mbps
+  Peak: 8.243 Mbps
+
+===== ACTUAL TRACED DROPS =====
+Device drops: 0
+Queue discipline drops: 75
+
+===== QUEUE GROWTH =====
+device_growth_bytes_per_s:
+  Maximum growth: 542000.00 bytes/s
+  Maximum drainage: -472000.00 bytes/s
+disc_growth_bytes_per_s:
+  Maximum growth: 791200.00 bytes/s
+  Maximum drainage: -588000.00 bytes/s
+
+===== DEVICE QUEUE PRESSURE =====
+Full-queue samples: 955/1100
+Full-queue sample percentage: 86.82%
+
+===== ANALYSIS COMPLETED =====

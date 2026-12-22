@@ -324,3 +324,19 @@ episodes and modest improvements in delay and packet loss.
 
 Further experiments are required before generalizing these findings
 to other network conditions or real-world deployments.
+
+
+## ENFS V3.0 — Research Extension
+
+The completed V3 extension introduces quantitative rate
+feedback, predictive queue control, adaptive feedback
+transmission and application goodput measurement.
+
+- [V3 research overview and results](v3/README.md)
+- [Development phases](v3/docs/DEVELOPMENT_HISTORY.md)
+- [Reproduction guide](v3/docs/REPRODUCTION_GUIDE.md)
+- [Experimental evidence](v3/evidence/)
+- [Research figures](v3/plots/)
+
+The original V1 and V2 source code and experimental
+results remain preserved.

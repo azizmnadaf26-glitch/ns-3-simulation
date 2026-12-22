@@ -1,0 +1,102 @@
+
+=================================================================
+FEEDBACK THRESHOLD: 0%
+=================================================================
+throughput_mbps                 :     7.708000  SD=0.075541
+mean_delay_ms                   :    19.333000  SD=0.363474
+flowmonitor_lost                :    28.600000  SD=3.847077
+utilization_pct                 :    96.886055  SD=0.951560
+startup_utilization_pct         :    87.758520  SD=2.558761
+later_utilization_pct           :    98.914396  SD=0.629642
+mean_queue_bytes                :  7630.899273  SD=285.976928
+p95_queue_bytes                 : 18539.200000  SD=2286.362001
+peak_queue_bytes                : 100583.200000  SD=2482.589616
+startup_drops                   :    27.400000  SD=1.673320
+later_drops                     :     1.200000  SD=2.683282
+total_disc_drops                :    28.600000  SD=3.847077
+received_ip_bytes               : 10624886.400000  SD=101973.186578
+jain_fairness                   :     0.999751  SD=0.000029
+feedback_sent                   :  1095.000000  SD=0.000000
+feedback_received               :  1095.000000  SD=0.000000
+feedback_acceptance_pct         :   100.000000  SD=0.000000
+feedback_reduction_pct          :     0.000000  SD=0.000000
+suppressed_rounds               :     0.000000  SD=0.000000
+max_feedback_gap_ms             :    50.000000  SD=0.000000
+feedback_payload_bytes          : 18615.000000  SD=0.000000
+
+=================================================================
+FEEDBACK THRESHOLD: 1%
+=================================================================
+throughput_mbps                 :     7.708000  SD=0.075541
+mean_delay_ms                   :    19.333000  SD=0.363474
+flowmonitor_lost                :    28.600000  SD=3.847077
+utilization_pct                 :    96.886055  SD=0.951560
+startup_utilization_pct         :    87.758520  SD=2.558761
+later_utilization_pct           :    98.914396  SD=0.629642
+mean_queue_bytes                :  7630.899273  SD=285.976928
+p95_queue_bytes                 : 18539.200000  SD=2286.362001
+peak_queue_bytes                : 100583.200000  SD=2482.589616
+startup_drops                   :    27.400000  SD=1.673320
+later_drops                     :     1.200000  SD=2.683282
+total_disc_drops                :    28.600000  SD=3.847077
+received_ip_bytes               : 10624886.400000  SD=101973.186578
+jain_fairness                   :     0.999751  SD=0.000029
+feedback_sent                   :   707.000000  SD=49.320381
+feedback_received               :   707.000000  SD=49.320381
+feedback_acceptance_pct         :   100.000000  SD=0.000000
+feedback_reduction_pct          :    35.433790  SD=4.504144
+suppressed_rounds               :    77.600000  SD=9.864076
+max_feedback_gap_ms             :   200.000000  SD=0.000000
+feedback_payload_bytes          : 12019.000000  SD=838.446480
+
+=================================================================
+FEEDBACK THRESHOLD: 2%
+=================================================================
+throughput_mbps                 :     7.665400  SD=0.062572
+mean_delay_ms                   :    19.775600  SD=0.283459
+flowmonitor_lost                :    28.600000  SD=3.847077
+utilization_pct                 :    96.348607  SD=0.790931
+startup_utilization_pct         :    87.783180  SD=2.575694
+later_utilization_pct           :    98.252036  SD=0.434531
+mean_queue_bytes                :  8014.394545  SD=199.337775
+p95_queue_bytes                 : 18698.400000  SD=2138.469733
+peak_queue_bytes                : 100583.200000  SD=2482.589616
+startup_drops                   :    27.400000  SD=1.673320
+later_drops                     :     1.200000  SD=2.683282
+total_disc_drops                :    28.600000  SD=3.847077
+received_ip_bytes               : 10567473.600000  SD=86654.248348
+jain_fairness                   :     0.999748  SD=0.000031
+feedback_sent                   :   629.000000  SD=29.664794
+feedback_received               :   629.000000  SD=29.664794
+feedback_acceptance_pct         :   100.000000  SD=0.000000
+feedback_reduction_pct          :    42.557078  SD=2.709114
+suppressed_rounds               :    93.200000  SD=5.932959
+max_feedback_gap_ms             :   200.000000  SD=0.000000
+feedback_payload_bytes          : 10693.000000  SD=504.301497
+
+=================================================================
+FEEDBACK THRESHOLD: 5%
+=================================================================
+throughput_mbps                 :     7.574600  SD=0.058248
+mean_delay_ms                   :    20.779200  SD=0.426130
+flowmonitor_lost                :    30.600000  SD=3.781534
+utilization_pct                 :    95.204109  SD=0.728486
+startup_utilization_pct         :    87.263800  SD=2.447210
+later_utilization_pct           :    96.968622  SD=0.422130
+mean_queue_bytes                :  8839.851636  SD=361.646404
+p95_queue_bytes                 : 21267.200000  SD=1059.378686
+peak_queue_bytes                : 100583.200000  SD=2482.589616
+startup_drops                   :    28.800000  SD=1.923538
+later_drops                     :     1.800000  SD=3.492850
+total_disc_drops                :    30.600000  SD=3.781534
+received_ip_bytes               : 10441883.200000  SD=82785.781262
+jain_fairness                   :     0.999749  SD=0.000023
+feedback_sent                   :   453.000000  SD=15.247951
+feedback_received               :   453.000000  SD=15.247951
+feedback_acceptance_pct         :   100.000000  SD=0.000000
+feedback_reduction_pct          :    58.630137  SD=1.392507
+suppressed_rounds               :   128.400000  SD=3.049590
+max_feedback_gap_ms             :   200.000000  SD=0.000000
+feedback_payload_bytes          :  7701.000000  SD=259.215162
+
+===== ALL 20 EXPERIMENTS ANALYZED =====

@@ -1,0 +1,100 @@
+
+===== ROBUSTNESS RESULTS =====
+
+================================================================================
+STANDARD: 5 senders, 8 Mbps
+================================================================================
+Metric                                V2       V3 periodic       V3 adaptive
+throughput_mbps                   7.9224            7.6348            7.6348
+mean_delay_ms                    29.8822           19.8686           19.8686
+flowmonitor_lost                 75.0000           33.6000           33.6000
+utilization_pct                  99.3448           95.9656           95.9656
+later_utilization_pct            99.9976           98.4141           98.4141
+mean_queue_bytes              18236.0211         8068.6898         8068.6898
+peak_queue_bytes              90703.2000       100561.6000       100561.6000
+total_disc_drops                 74.4000           33.6000           33.6000
+received_ip_bytes          11080136.0000     10524996.8000     10524996.8000
+jain_fairness                     0.9990            0.9996            0.9996
+feedback_sent                    21.0000         1095.0000          771.0000
+
+Adaptive feedback reduction: 29.59%
+
+================================================================================
+LOW-LOAD: 2 senders, 8 Mbps
+================================================================================
+Metric                                V2       V3 periodic       V3 adaptive
+throughput_mbps                   6.6044            6.6044            6.6044
+mean_delay_ms                    12.5182           12.5182           12.5182
+flowmonitor_lost                  0.0000            0.0000            0.0000
+utilization_pct                  83.0160           83.0160           83.0160
+later_utilization_pct            83.4114           83.4114           83.4114
+mean_queue_bytes                702.1735          702.1735          702.1735
+peak_queue_bytes               3478.0000         3478.0000         3478.0000
+total_disc_drops                  0.0000            0.0000            0.0000
+received_ip_bytes           9100235.2000      9100235.2000      9100235.2000
+jain_fairness                     1.0000            1.0000            1.0000
+feedback_sent                     0.0000          438.0000          110.0000
+
+Adaptive feedback reduction: 74.89%
+
+================================================================================
+HEAVY-LOAD: 8 senders, 8 Mbps
+================================================================================
+Metric                                V2       V3 periodic       V3 adaptive
+throughput_mbps                   7.9236            7.6400            7.6400
+mean_delay_ms                    36.3668           21.7706           21.7706
+flowmonitor_lost                150.2000           71.0000           71.0000
+utilization_pct                  99.3619           96.0307           96.0307
+later_utilization_pct           100.0011           98.2386           98.2386
+mean_queue_bytes              24949.3596        10262.6636        10262.6636
+peak_queue_bytes             120187.2000       131504.0000       131504.0000
+total_disc_drops                148.4000           71.0000           71.0000
+received_ip_bytes          11082110.4000     10530231.2000     10530231.2000
+jain_fairness                     0.9984            0.9988            0.9988
+feedback_sent                    14.4000         1752.0000         1160.0000
+
+Adaptive feedback reduction: 33.79%
+
+================================================================================
+REDUCED-CAPACITY: 5 senders, 5 Mbps
+================================================================================
+Metric                                V2       V3 periodic       V3 adaptive
+throughput_mbps                   4.9610            4.7738            4.7738
+mean_delay_ms                    41.1510           23.1028           23.1028
+flowmonitor_lost                 87.6000           38.2000           38.2000
+utilization_pct                  99.5342           96.0037           96.0037
+later_utilization_pct           100.0011           98.0091           98.0091
+mean_queue_bytes              18445.2535         7055.8062         7055.8062
+peak_queue_bytes              95353.6000        95353.6000        95353.6000
+total_disc_drops                 87.4000           38.2000           38.2000
+received_ip_bytes           6937912.0000      6580380.8000      6580380.8000
+jain_fairness                     0.9963            0.9994            0.9994
+feedback_sent                    23.0000         1095.0000          680.0000
+
+Adaptive feedback reduction: 37.90%
+
+===== ADAPTIVE VS PERIODIC TELEMETRY =====
+standard: 5/5 identical telemetry files
+low-load: 5/5 identical telemetry files
+heavy-load: 5/5 identical telemetry files
+reduced-capacity: 5/5 identical telemetry files
+
+===== PAIRED V3-ADAPTIVE MINUS V2 =====
+standard           throughput_mbps        delta=-0.2876 CI=[-0.3692, -0.2060]
+standard           mean_delay_ms          delta=-10.0136 CI=[-11.0410, -8.9862]
+standard           flowmonitor_lost       delta=-41.4000 CI=[-50.8399, -31.9601]
+standard           mean_queue_bytes       delta=-10167.3313 CI=[-11067.3295, -9267.3331]
+low-load           throughput_mbps        delta=+0.0000 CI=[0.0000, 0.0000]
+low-load           mean_delay_ms          delta=+0.0000 CI=[0.0000, 0.0000]
+low-load           flowmonitor_lost       delta=+0.0000 CI=[0.0000, 0.0000]
+low-load           mean_queue_bytes       delta=+0.0000 CI=[0.0000, 0.0000]
+heavy-load         throughput_mbps        delta=-0.2836 CI=[-0.3231, -0.2441]
+heavy-load         mean_delay_ms          delta=-14.5962 CI=[-15.1711, -14.0213]
+heavy-load         flowmonitor_lost       delta=-79.2000 CI=[-85.6159, -72.7841]
+heavy-load         mean_queue_bytes       delta=-14686.6960 CI=[-15232.1824, -14141.2096]
+reduced-capacity   throughput_mbps        delta=-0.1872 CI=[-0.2269, -0.1475]
+reduced-capacity   mean_delay_ms          delta=-18.0482 CI=[-18.6600, -17.4364]
+reduced-capacity   flowmonitor_lost       delta=-49.4000 CI=[-51.2831, -47.5169]
+reduced-capacity   mean_queue_bytes       delta=-11389.4473 CI=[-11829.1350, -10949.7595]
+
+===== ALL 60 EXPERIMENTS ANALYZED =====

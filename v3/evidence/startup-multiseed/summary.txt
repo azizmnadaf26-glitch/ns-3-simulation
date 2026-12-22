@@ -1,0 +1,82 @@
+
+============================================================
+MODE: compatibility
+============================================================
+throughput_mbps             :     7.922000  SD=0.002000
+mean_delay_ms               :    29.813000  SD=0.478848
+flowmonitor_lost            :    76.200000  SD=0.836660
+utilization_pct             :    99.342556  SD=0.025872
+startup_utilization_pct     :    96.385160  SD=0.135858
+later_utilization_pct       :    99.999756  SD=0.002932
+mean_queue_bytes            : 18109.176000  SD=474.548680
+p95_queue_bytes             : 23912.800000  SD=322.060864
+peak_queue_bytes            : 89398.400000  SD=3214.617364
+full_device_pct             :    85.872727  SD=4.103315
+startup_drops               :    28.800000  SD=1.483240
+later_drops                 :    45.800000  SD=1.303840
+total_disc_drops            :    74.600000  SD=0.547723
+received_ip_bytes           : 11079889.600000  SD=2835.366079
+jain_fairness               :     0.998227  SD=0.000940
+feedback_sent               :    19.000000  SD=5.477226
+
+============================================================
+MODE: alpha-0.25
+============================================================
+throughput_mbps             :     7.533200  SD=0.065044
+mean_delay_ms               :    20.607200  SD=0.382877
+flowmonitor_lost            :    37.000000  SD=2.000000
+utilization_pct             :    94.687909  SD=0.826241
+startup_utilization_pct     :    80.589800  SD=3.803463
+later_utilization_pct       :    97.820822  SD=0.232521
+mean_queue_bytes            :  8716.289455  SD=295.775259
+p95_queue_bytes             : 25148.000000  SD=1761.397173
+peak_queue_bytes            : 112976.000000  SD=2501.626671
+full_device_pct             :    25.836364  SD=2.537650
+startup_drops               :    31.400000  SD=1.516575
+later_drops                 :     5.600000  SD=1.516575
+total_disc_drops            :    37.000000  SD=2.000000
+received_ip_bytes           : 10385774.400000  SD=83079.268056
+jain_fairness               :     0.999751  SD=0.000010
+feedback_sent               :  1095.000000  SD=0.000000
+
+============================================================
+MODE: alpha-0.50
+============================================================
+throughput_mbps             :     7.564600  SD=0.092330
+mean_delay_ms               :    20.101800  SD=0.540869
+flowmonitor_lost            :    33.200000  SD=2.489980
+utilization_pct             :    95.081575  SD=1.157640
+startup_utilization_pct     :    81.938340  SD=3.741252
+later_utilization_pct       :    98.002293  SD=0.738851
+mean_queue_bytes            :  8214.272364  SD=412.121033
+p95_queue_bytes             : 23202.400000  SD=2089.311083
+peak_queue_bytes            : 103737.600000  SD=1842.951112
+full_device_pct             :    21.854545  SD=4.300970
+startup_drops               :    27.600000  SD=0.547723
+later_drops                 :     5.600000  SD=2.073644
+total_disc_drops            :    33.200000  SD=2.489980
+received_ip_bytes           : 10430085.600000  SD=131143.099875
+jain_fairness               :     0.999699  SD=0.000124
+feedback_sent               :  1095.000000  SD=0.000000
+
+============================================================
+MODE: alpha-0.75
+============================================================
+throughput_mbps             :     7.470800  SD=0.126245
+mean_delay_ms               :    20.431600  SD=0.498324
+flowmonitor_lost            :    37.400000  SD=3.646917
+utilization_pct             :    93.902422  SD=1.594344
+startup_utilization_pct     :    79.263820  SD=4.624476
+later_utilization_pct       :    97.155444  SD=0.959019
+mean_queue_bytes            :  8426.267273  SD=370.865691
+p95_queue_bytes             : 24196.000000  SD=1372.236131
+peak_queue_bytes            : 96916.000000  SD=2646.304593
+full_device_pct             :    25.054545  SD=4.093232
+startup_drops               :    28.800000  SD=1.483240
+later_drops                 :     8.600000  SD=4.878524
+total_disc_drops            :    37.400000  SD=3.646917
+received_ip_bytes           : 10301301.600000  SD=169630.964570
+jain_fairness               :     0.999744  SD=0.000164
+feedback_sent               :  1095.000000  SD=0.000000
+
+===== ALL 20 EXPERIMENTS ANALYZED =====

@@ -1,0 +1,9 @@
+scenario,baseline,candidate,mean_goodput_delta_mbps,sample_sd,ci95_lower,ci95_upper
+standard,v2,v3-adaptive,-0.30554439999999994,0.05722437362959978,-0.3765978418634636,-0.23449095813653625
+standard,v3-periodic,v3-adaptive,0.0,0.0,0.0,0.0
+low-load,v2,v3-adaptive,0.0,0.0,0.0,0.0
+low-load,v3-periodic,v3-adaptive,0.0,0.0,0.0,0.0
+heavy-load,v2,v3-adaptive,-0.29970719999999995,0.029328206307239528,-0.33612297652382045,-0.26329142347617945
+heavy-load,v3-periodic,v3-adaptive,0.0,0.0,0.0,0.0
+reduced-capacity,v2,v3-adaptive,-0.19466500000000017,0.02761346481338396,-0.2289516438253456,-0.16037835617465473
+reduced-capacity,v3-periodic,v3-adaptive,0.0,0.0,0.0,0.0

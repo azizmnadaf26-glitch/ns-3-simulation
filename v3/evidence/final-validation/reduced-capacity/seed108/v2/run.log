@@ -1,0 +1,188 @@
+[V3 telemetry] Root queue discipline: ns3::FqCoDelQueueDisc
+[V3] Quantitative feedback: DISABLED
+
+ENFS v3.0 - Predictive Adaptive Feedback Controller
+Senders: 5
+Startup offset: 50 ms per sender index
+TCP: NewReno; data port: 5000
+ENFS feedback: UDP port 9000
+Bottleneck: 5 Mbps; queue limit: 20 packets
+Congestion threshold: 15 packets; clear threshold: 10 packets
+Persistence interval: 50 ms
+Simulation duration: 12 seconds
+
+[Sender 1] TCP connected at 1.02219 s
+[Sender 2] TCP connected at 1.07311 s
+[ENFS v2] Congestion candidate started at 1.08567 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 1.1065 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 1.12104 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 1.12213 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 1.12218 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 1.12515 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 1.12899 s; queue = 15 packets
+[Sender 3] TCP connected at 1.12985 s
+[ENFS v2] Congestion candidate started at 1.13446 s; queue = 15 packets
+
+[ENFS v2] Congestion confirmed at 1.18446 s; persistence = 50 ms; queue = 20 packets; event #1
+[ENFS] Sent CONGESTION feedback to 10.1.1.1 at 1.18446 s
+[ENFS] Sent CONGESTION feedback to 10.1.2.1 at 1.18446 s
+[ENFS] Sent CONGESTION feedback to 10.1.3.1 at 1.18446 s
+[ENFS] Sent CONGESTION feedback to 10.1.4.1 at 1.18446 s
+[ENFS] Sent CONGESTION feedback to 10.1.5.1 at 1.18446 s
+[ENFS] Sender 1 accepted CONGESTION sequence 1 at 1.18547 s; offered rate now 2.25 Mbps
+[ENFS] Sender 2 accepted CONGESTION sequence 1 at 1.18547 s; offered rate now 2.25 Mbps
+[ENFS] Sender 3 accepted CONGESTION sequence 1 at 1.18547 s; offered rate now 2.25 Mbps
+[ENFS] Sender 4 accepted CONGESTION sequence 1 at 1.18547 s; offered rate now 2.25 Mbps
+[ENFS] Sender 5 accepted CONGESTION sequence 1 at 1.18547 s; offered rate now 2.25 Mbps
+[Sender 4] TCP connected at 1.19064 s
+[Sender 5] TCP connected at 1.23975 s
+[ENFS v2] Clear candidate started at 2.23883 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.23977 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.24166 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.24355 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.24544 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.24638 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.24827 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.24921 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.2511 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.25205 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.25299 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.25393 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.26432 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.26621 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.27376 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.34267 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.34456 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.34645 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.34833 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.34928 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.35211 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.35396 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 2.3549 s; queue = 10 packets
+
+[ENFS v2] Congestion clear confirmed at 2.4049 s; persistence = 50 ms; queue = 5 packets
+[ENFS] Sent CLEAR feedback to 10.1.1.1 at 2.4049 s
+[ENFS] Sent CLEAR feedback to 10.1.2.1 at 2.4049 s
+[ENFS] Sent CLEAR feedback to 10.1.3.1 at 2.4049 s
+[ENFS] Sent CLEAR feedback to 10.1.4.1 at 2.4049 s
+[ENFS] Sent CLEAR feedback to 10.1.5.1 at 2.4049 s
+[ENFS] Sender 1 accepted CLEAR sequence 2 at 2.40591 s; offered rate now 2.5 Mbps
+[ENFS] Sender 2 accepted CLEAR sequence 2 at 2.40591 s; offered rate now 2.5 Mbps
+[ENFS] Sender 3 accepted CLEAR sequence 2 at 2.40591 s; offered rate now 2.5 Mbps
+[ENFS] Sender 4 accepted CLEAR sequence 2 at 2.40591 s; offered rate now 2.5 Mbps
+[ENFS] Sender 5 accepted CLEAR sequence 2 at 2.40591 s; offered rate now 2.5 Mbps
+[ENFS v2] Congestion candidate started at 2.8073 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.80919 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.81107 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.81197 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.81386 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.81575 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.81763 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.81952 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.82141 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.82429 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.82618 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.82807 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.82995 s; queue = 15 packets
+[ENFS v2] Congestion candidate started at 2.83179 s; queue = 15 packets
+
+[ENFS v2] Congestion confirmed at 2.88179 s; persistence = 50 ms; queue = 19 packets; event #2
+[ENFS] Sent CONGESTION feedback to 10.1.1.1 at 2.88179 s
+[ENFS] Sent CONGESTION feedback to 10.1.2.1 at 2.88179 s
+[ENFS] Sent CONGESTION feedback to 10.1.3.1 at 2.88179 s
+[ENFS] Sent CONGESTION feedback to 10.1.4.1 at 2.88179 s
+[ENFS] Sent CONGESTION feedback to 10.1.5.1 at 2.88179 s
+[ENFS] Sender 1 accepted CONGESTION sequence 3 at 2.8828 s; offered rate now 1.875 Mbps
+[ENFS] Sender 2 accepted CONGESTION sequence 3 at 2.8828 s; offered rate now 1.875 Mbps
+[ENFS] Sender 3 accepted CONGESTION sequence 3 at 2.8828 s; offered rate now 1.875 Mbps
+[ENFS] Sender 4 accepted CONGESTION sequence 3 at 2.8828 s; offered rate now 1.875 Mbps
+[ENFS] Sender 5 accepted CONGESTION sequence 3 at 2.8828 s; offered rate now 1.875 Mbps
+[ENFS v2] Clear candidate started at 4.46354 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.71751 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.7194 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.72223 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.72601 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.7279 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.72978 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.73262 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.73545 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.73922 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.74111 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.743 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.74489 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.74678 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.74866 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.75055 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 7.75244 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.71721 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.71815 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.72004 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.72193 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.7257 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.72854 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 8.73042 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.9186 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.9205 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.9224 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.9243 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.9262 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.9281 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.9299 s; queue = 10 packets
+[ENFS v2] Clear candidate started at 10.9479 s; queue = 10 packets
+
+===== ENFS V3 CONTROLLER DIAGNOSTICS =====
+Quantitative control epochs: 0
+Final recommended rate: 3 Mbps
+Invalid feedback messages: 0
+[V3 telemetry] Measurement CSV saved.
+Flow 1: 10.1.1.1 -> 10.2.0.2
+  TX packets: 2247, RX packets: 2217, lost: 21
+  Throughput: 0.925 Mbps
+  Mean packet delay: 44.414 ms
+
+Flow 3: 10.1.2.1 -> 10.2.0.2
+  TX packets: 2577, RX packets: 2553, lost: 19
+  Throughput: 1.077 Mbps
+  Mean packet delay: 39.464 ms
+
+Flow 5: 10.1.3.1 -> 10.2.0.2
+  TX packets: 2292, RX packets: 2271, lost: 15
+  Throughput: 0.964 Mbps
+  Mean packet delay: 41.134 ms
+
+Flow 7: 10.1.4.1 -> 10.2.0.2
+  TX packets: 2594, RX packets: 2576, lost: 16
+  Throughput: 1.099 Mbps
+  Mean packet delay: 37.983 ms
+
+Flow 14: 10.1.5.1 -> 10.2.0.2
+  TX packets: 2234, RX packets: 2209, lost: 12
+  Throughput: 0.947 Mbps
+  Mean packet delay: 40.695 ms
+
+\n===== PER-SENDER FEEDBACK DIAGNOSTICS =====\nSender 1: received=3, fresh=3, stale=0, state_changes=3\nSender 2: received=3, fresh=3, stale=0, state_changes=3\nSender 3: received=3, fresh=3, stale=0, state_changes=3\nSender 4: received=3, fresh=3, stale=0, state_changes=3\nSender 5: received=3, fresh=3, stale=0, state_changes=3\n===== ENFS AGGREGATE RESULTS =====\nTransmitted packets: 11944
+Received packets: 11826
+Lost packets (FlowMonitor): 83
+Loss ratio: 0.007
+Aggregate throughput estimate: 4.961 Mbps
+Mean packet delay: 40.620 ms
+Maximum queue occupancy: 20 packets
+Queue occupancy change events: 23696
+Congestion episodes: 2
+Feedback messages sent: 15
+Feedback messages received: 15
+
+===== ENFS V2 TEMPORAL HYSTERESIS DIAGNOSTICS =====
+Congestion candidates started: 22
+Congestion candidates cancelled: 20
+Congestion transitions confirmed: 2
+Clear candidates started: 55
+Clear candidates cancelled: 54
+Clear transitions confirmed: 1
+
+===== APPLICATION GOODPUT =====
+Measurement start: 1.000 s
+Measurement end: 12.000 s
+Application payload bytes: 6203280
+Application goodput: 4.511476 Mbps
+Application bytes including cleanup: 6320664

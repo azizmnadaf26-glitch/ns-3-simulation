@@ -1,0 +1,3 @@
+[0/2] Re-checking globbed directories...
+[1/3] Building CXX object scratch/CMakeFiles/scratch_enfs-feedback-v3-a_enfs-feedback-v3-a.dir/enfs-feedback-v3-a/enfs-feedback-v3-a.cc.o
+[2/3] Linking CXX executable /home/azizmn/ENFS/src/ns-3.47/build/scratch/enfs-feedback-v3-a/ns3.47-enfs-feedback-v3-a-default
